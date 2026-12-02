@@ -1,6 +1,6 @@
 # bgpcollect — IPv4-сети сервиса: google
-# prefixes: 163
-# generated_at: 2026-12-01T01:06:42+00:00
+# prefixes: 164
+# generated_at: 2026-12-02T10:09:22+00:00
 # sources: ripestat-ris(AS×14), official:google_json, exclude[ripestat-ris(AS×1), official:google_json]
 
 create google hash:net family inet hashsize 4096 maxelem 1000000 -exist
@@ -64,6 +64,7 @@ add google 65.19.244.0/23 -exist
 add google 66.22.228.0/23 -exist
 add google 66.102.0.0/20 -exist
 add google 66.249.64.0/19 -exist
+add google 69.1.208.0/21 -exist
 add google 70.32.128.0/19 -exist
 add google 72.14.192.0/18 -exist
 add google 74.114.24.0/21 -exist

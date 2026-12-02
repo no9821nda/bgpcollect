@@ -1,6 +1,6 @@
 # bgpcollect — IPv4-сети сервиса: google
-# prefixes: 163
-# generated_at: 2026-12-01T01:06:42+00:00
+# prefixes: 164
+# generated_at: 2026-12-02T10:09:22+00:00
 # sources: ripestat-ris(AS×14), official:google_json, exclude[ripestat-ris(AS×1), official:google_json]
 
 /ip firewall address-list
@@ -64,6 +64,7 @@ add list=google address=65.19.244.0/23
 add list=google address=66.22.228.0/23
 add list=google address=66.102.0.0/20
 add list=google address=66.249.64.0/19
+add list=google address=69.1.208.0/21
 add list=google address=70.32.128.0/19
 add list=google address=72.14.192.0/18
 add list=google address=74.114.24.0/21

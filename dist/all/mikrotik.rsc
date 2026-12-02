@@ -1,6 +1,6 @@
 # bgpcollect — IPv4-сети сервиса: all
-# prefixes: 618
-# generated_at: 2026-12-01T01:06:49+00:00
+# prefixes: 619
+# generated_at: 2026-12-02T10:09:26+00:00
 # sources: exclude[ripestat-ris(AS×1), official:google_json], official:cidr_list, official:google_json, ripestat-ris(AS×1), ripestat-ris(AS×14), ripestat-ris(AS×2), ripestat-ris(AS×5), static
 
 /ip firewall address-list
@@ -324,6 +324,7 @@ add list=all address=68.154.28.96/28
 add list=all address=68.220.57.64/28
 add list=all address=68.221.77.176/28
 add list=all address=68.221.180.96/28
+add list=all address=69.1.208.0/21
 add list=all address=69.63.176.0/20
 add list=all address=69.171.224.0/19
 add list=all address=70.32.128.0/19

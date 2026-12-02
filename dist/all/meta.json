@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T01:06:49+00:00",
+  "generated_at": "2026-12-02T10:09:26+00:00",
   "sources": [
     "exclude[ripestat-ris(AS×1), official:google_json]",
     "official:cidr_list",
@@ -21,6 +21,6 @@
     "meta"
   ],
   "service": "all",
-  "prefix_count": 618,
-  "address_count": 3518832
+  "prefix_count": 619,
+  "address_count": 3520880
 }

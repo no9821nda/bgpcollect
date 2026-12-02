@@ -1,6 +1,6 @@
 # bgpcollect — IPv4-сети сервиса: youtube
-# prefixes: 57
-# generated_at: 2026-12-01T01:06:44+00:00
+# prefixes: 56
+# generated_at: 2026-12-02T10:09:23+00:00
 # sources: ripestat-ris(AS×2)
 
 /ip firewall address-list
@@ -35,12 +35,11 @@ add list=youtube address=50.218.244.0/24
 add list=youtube address=50.218.248.0/24
 add list=youtube address=50.218.250.0/23
 add list=youtube address=50.218.252.0/24
-add list=youtube address=57.140.198.0/24
-add list=youtube address=57.140.201.0/24
-add list=youtube address=57.140.212.0/24
+add list=youtube address=57.140.192.0/18
 add list=youtube address=64.15.112.0/20
 add list=youtube address=65.19.244.0/23
 add list=youtube address=66.22.228.0/23
+add list=youtube address=69.1.208.0/21
 add list=youtube address=104.237.160.0/19
 add list=youtube address=136.22.128.0/23
 add list=youtube address=136.22.130.0/24
