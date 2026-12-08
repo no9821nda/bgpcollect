@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T01:18:41+00:00",
+  "generated_at": "2026-12-08T23:07:52+00:00",
   "sources": [
     "ripestat-ris(AS×14)",
     "official:google_json",
@@ -22,9 +22,9 @@
     139190
   ],
   "raw_prefix_count": 2378,
-  "added": 0,
-  "removed": 0,
+  "added": 5,
+  "removed": 5,
   "service": "google",
   "prefix_count": 164,
-  "address_count": 1759488
+  "address_count": 1743104
 }
