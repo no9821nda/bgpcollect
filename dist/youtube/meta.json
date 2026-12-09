@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T23:07:52+00:00",
+  "generated_at": "2026-12-09T09:46:14+00:00",
   "sources": [
     "ripestat-ris(AS×2)"
   ],
@@ -7,7 +7,7 @@
     36040,
     43515
   ],
-  "raw_prefix_count": 392,
+  "raw_prefix_count": 393,
   "added": 0,
   "removed": 0,
   "service": "youtube",
