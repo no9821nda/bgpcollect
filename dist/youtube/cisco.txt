@@ -1,6 +1,6 @@
 ! bgpcollect — IPv4-сети сервиса: youtube
 ! prefixes: 56
-! generated_at: 2026-12-21T20:50:10+00:00
+! generated_at: 2026-12-22T05:38:46+00:00
 ! sources: ripestat-ris(AS×2)
 
 ip prefix-list youtube permit 34.0.0.0/15
