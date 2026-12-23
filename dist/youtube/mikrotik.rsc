@@ -1,6 +1,6 @@
 # bgpcollect — IPv4-сети сервиса: youtube
 # prefixes: 56
-# generated_at: 2026-12-23T04:51:46+00:00
+# generated_at: 2026-12-23T18:40:47+00:00
 # sources: ripestat-ris(AS×2)
 
 /ip firewall address-list
