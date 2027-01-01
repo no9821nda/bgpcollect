@@ -1,6 +1,6 @@
 # bgpcollect — IPv4-сети сервиса: claude
 # prefixes: 1
-# generated_at: 2026-12-31T19:31:42+00:00
+# generated_at: 2027-01-01T05:28:20+00:00
 # sources: ripestat-ris(AS×1), static
 
 /ip firewall address-list
